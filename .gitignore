@@ -1,0 +1,24 @@
+# Credenciales y configuracion local (copiar conexion.example.php a conexion.php y completarlo)
+config/conexion.php
+config/*.local.php
+.env
+
+# Dependencias de Composer (se instalan con: composer install)
+vendor/
+include/vendor/
+
+# Archivos generados y registros
+*.log
+*.zip
+boletas/
+uploads/
+tmp/
+
+# Editores y sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Clave de API del asistente IA (se completa localmente)
+config/ia.php
