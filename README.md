@@ -1,6 +1,8 @@
-# Sistema de Compra y Venta (PHP, SQL Server y JavaScript)
+# Sistema Predictivo de Planificación Financiera (PHP, SQL Server y JavaScript)
 
-Sistema web de compras, ventas, inventario, clientes, proveedores y reportes financieros, desarrollado con PHP, SQL Server y JavaScript.
+Sistema web para planificar las finanzas de emprendimientos femeninos en Suba, Bogotá: compras, ventas, inventario, flujo de caja, tablero financiero y proyecciones.
+
+Tesis de la Universidad EAN, desarrollada en equipo.
 
 ## Origen del proyecto
 
@@ -13,7 +15,8 @@ Este proyecto parte de una base creada por **Anderson Bastidas** como práctica 
 - **Ventas, compras, productos, clientes, proveedores, sucursales y unidades de medida**, con sus listados y mantenimientos.
 - **Control de acceso por roles:** cada operación de los controladores valida la sesión y el permiso del rol antes de ejecutarse (`config/conexion.example.php`, funciones `requerir_sesion` y `requerir_permiso`).
 - **Reportes en PDF** (`controller/pdfprint.php`, usa dompdf vía Composer).
-- **Módulos de análisis financiero:** flujo de caja, salud financiera, alertas, metas, diagnóstico y predicción (`controller/` y `models/`).
+- **Módulos de análisis financiero:** flujo de caja, salud financiera, alertas, metas y diagnóstico (`controller/` y `models/`).
+- **Proyecciones:** compara cuatro modelos (pronóstico ingenuo, promedio móvil, suavizamiento exponencial y regresión lineal) con MAE y RMSE, y elige el de menor error (`models/Prediccion.php`).
 - **Asistente con IA** (`controller/asistenteia.php`, `models/AsistenteIA.php`), que requiere una API key propia (ver configuración).
 
 El diagrama de casos de uso está en `docs/`.
@@ -35,6 +38,8 @@ El diagrama de casos de uso está en `docs/`.
 ## Estado
 
 - Ambiente de desarrollo local. No está desplegado en producción.
+- La pantalla de inicio muestra compañías de ejemplo ("Compañía 1" y "Compañía 2") con datos de relleno.
+- Los datos que aparecen en las demostraciones son ficticios.
 - Las pruebas automáticas **no están incluidas** en este repositorio.
 - Los archivos de estilo y de plantilla visual (carpetas `assets/` y `docs/template/`) **no están incluidos** en esta versión; sin ellos la interfaz se ve sin estilos.
 
